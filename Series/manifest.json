@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "BookOwls Series Price Tracker",
+  "version": "1.0.3",
+  "description": "Collect paperback and hardcover prices from BookOwlsBD product pages and total a book series.",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel", "tabs"],
+  "host_permissions": ["https://*.bookowlsbd.com/*"],
+  "action": {
+    "default_title": "Open Series Price Tracker"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  }
+}
